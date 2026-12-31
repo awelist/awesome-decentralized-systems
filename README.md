@@ -48,6 +48,7 @@
 - [Bitcoin](https://bitcoin.org/) — The first decentralized cryptocurrency, based on a peer-to-peer protocol for secure transactions.
 - [The InterPlanetary Naming System (IPNS)](https://docs.ipfs.tech/concepts/ipns/) — A decentralized naming system for IPFS, enabling persistent links to content.
 - [Hyperledger Fabric](https://www.hyperledger.org/use/fabric) — An enterprise-grade, permissioned blockchain framework for decentralized applications.
+- [Block Zero (BLOZ)](https://bloz.org/) – Independent Bitcoin Core-derived proof-of-work blockchain using RandomX for CPU-oriented mining, with its own mainnet, wallet, node software, block explorer, and mining infrastructure.
 
 ## Distributed Computing Frameworks
 
